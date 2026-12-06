@@ -1,0 +1,1 @@
+import{a1 as t}from"./index-DOolJ3_Z.js";function s(){return t.get("/subjects")}function u(e){return t.get(`/subjects/${e}/knowledge-points`)}function i(e,n){return t.post(`/subjects/${e}/knowledge-points`,n)}function r(e,n){return t.put(`/knowledge-points/${e}`,n)}function c(e){return t.delete(`/knowledge-points/${e}`)}export{s as a,i as c,c as d,u as f,r as u};

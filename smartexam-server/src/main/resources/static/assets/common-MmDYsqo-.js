@@ -1,0 +1,1 @@
+import{a1 as e}from"./index-DOolJ3_Z.js";function s(){return e.get("/dashboard/stats")}function n(){return e.get("/notices")}function c(t){return e.post("/notices",t)}function r(t){return e.delete(`/notices/${t}`)}function a(t){return e.get("/logs",{params:t})}export{n as a,a as b,c,r as d,s as f};

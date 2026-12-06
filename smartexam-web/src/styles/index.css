@@ -1,0 +1,411 @@
+/* ===== 智考云 全局样式 ===== */
+:root {
+  --brand: #1f6feb;
+  --brand-dark: #1959bc;
+  --brand-soft: #eaf2ff;
+  --sidebar: #1d283a;
+  --sidebar-hover: #26334a;
+  --page-bg: #f4f6fa;
+  --card-border: #e6eaf1;
+  --text-main: #1f2937;
+  --text-regular: #4b5563;
+  --text-muted: #8a94a6;
+  --radius: 8px;
+  --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 3px rgba(16, 24, 40, 0.03);
+
+  --el-color-primary: #1f6feb;
+  --el-color-primary-light-3: #629af1;
+  --el-color-primary-light-5: #8fb7f5;
+  --el-color-primary-light-7: #bcd4f9;
+  --el-color-primary-light-8: #d2e2fb;
+  --el-color-primary-light-9: #e9f1fd;
+  --el-color-primary-dark-2: #1959bc;
+  --el-border-radius-base: 6px;
+  --el-font-size-base: 13px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Microsoft YaHei', 'PingFang SC', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 13px;
+  color: var(--text-main);
+  background: var(--page-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--brand);
+  text-decoration: none;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cfd6e2;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b6c0d0;
+}
+
+/* ===== Element Plus 细节修正 ===== */
+.el-card {
+  border-radius: var(--radius);
+  border-color: var(--card-border);
+  box-shadow: var(--shadow-card) !important;
+}
+
+.el-card__header {
+  padding: 14px 18px;
+  border-bottom: 1px solid #eef1f6;
+}
+
+.el-card__body {
+  padding: 18px;
+}
+
+.el-table {
+  font-size: 13px;
+  --el-table-border-color: #eef1f6;
+  --el-table-header-bg-color: #f5f7fa;
+  --el-table-row-hover-bg-color: #f7faff;
+  color: var(--text-regular);
+}
+
+.el-table th.el-table__cell {
+  background: #f5f7fa !important;
+  color: #4b5563;
+  font-weight: 600;
+}
+
+.el-table .cell {
+  line-height: 20px;
+}
+
+.el-table__empty-block {
+  min-height: 180px;
+}
+
+.el-dialog {
+  border-radius: var(--radius);
+}
+
+.el-dialog__header {
+  padding: 16px 20px;
+  margin-right: 0;
+  border-bottom: 1px solid #eef1f6;
+}
+
+.el-dialog__title {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.el-dialog__body {
+  padding: 20px;
+}
+
+.el-dialog__footer {
+  padding: 12px 20px;
+  border-top: 1px solid #eef1f6;
+}
+
+.el-drawer__header {
+  margin-bottom: 0;
+  padding: 16px 20px;
+  border-bottom: 1px solid #eef1f6;
+  color: var(--text-main);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.el-drawer__body {
+  padding: 20px;
+}
+
+.el-tag {
+  border-radius: 4px;
+}
+
+.el-button {
+  font-weight: 400;
+}
+
+.el-pagination {
+  --el-pagination-font-size: 13px;
+}
+
+.el-form-item__label {
+  color: var(--text-regular);
+}
+
+.el-message-box {
+  border-radius: var(--radius);
+}
+
+/* ===== 通用布局工具类 ===== */
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.page-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.page-head h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.page-head .page-desc {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.card-block {
+  background: #fff;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+}
+
+.card-block .card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-bottom: 1px solid #eef1f6;
+}
+
+.card-head .card-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.card-head .card-sub {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-left: 8px;
+}
+
+.card-body {
+  padding: 18px;
+}
+
+.filter-bar {
+  padding: 16px 18px 2px;
+}
+
+.filter-bar .el-form-item {
+  margin-bottom: 14px;
+  margin-right: 16px;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 12px 18px;
+  border-bottom: 1px solid #eef1f6;
+}
+
+.toolbar .toolbar-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.table-pager {
+  display: flex;
+  justify-content: flex-end;
+  padding: 14px 18px;
+}
+
+.muted {
+  color: var(--text-muted);
+}
+
+.small {
+  font-size: 12px;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.gap-8 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.gap-12 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* 统计卡 */
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+}
+
+.stat-card {
+  position: relative;
+  background: #fff;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  padding: 16px 18px;
+  overflow: hidden;
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 16px;
+  bottom: 16px;
+  width: 3px;
+  border-radius: 2px;
+  background: var(--brand);
+}
+
+.stat-card.is-cyan::before {
+  background: #13a8a8;
+}
+
+.stat-card.is-orange::before {
+  background: #f59e0b;
+}
+
+.stat-card.is-gray::before {
+  background: #94a3b8;
+}
+
+.stat-label {
+  color: var(--text-muted);
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.stat-value {
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-main);
+}
+
+.stat-unit {
+  margin-left: 4px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+/* 空状态 */
+.empty-wrap {
+  padding: 24px 0;
+}
+
+/* 相似题 / 阅卷 等 */
+.option-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.option-badge {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  line-height: 24px;
+  text-align: center;
+  border: 1px solid #d7deea;
+  border-radius: 50%;
+  font-size: 12px;
+  color: var(--text-regular);
+  background: #f8fafc;
+}
+
+.answer-block {
+  background: #f8fafc;
+  border: 1px solid #eef1f6;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 13px;
+  color: var(--text-regular);
+  line-height: 1.7;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.answer-block.is-mine {
+  background: #f4f8ff;
+  border-color: #dce8fb;
+}
+
+.answer-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.alert-inline {
+  margin-bottom: 16px;
+}
+
+@media (max-width: 1280px) {
+  .stat-value {
+    font-size: 22px;
+  }
+}

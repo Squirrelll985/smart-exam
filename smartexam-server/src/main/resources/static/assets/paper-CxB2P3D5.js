@@ -1,0 +1,1 @@
+import{a1 as r}from"./index-DOolJ3_Z.js";function a(e){return r.get("/papers",{params:e})}function p(e){return r.get(`/papers/${e}`)}function n(e){return r.post("/papers",e)}function s(e){return r.post("/papers/auto",e)}function o(e){return r.delete(`/papers/${e}`)}export{a,s as b,n as c,o as d,p as f};
